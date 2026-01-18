@@ -1,0 +1,41 @@
+paths:
+  clips_dir: media/clips
+  alerts_log: logs/alerts.jsonl
+  zones: configs/zones.json
+  rules: configs/rules.json
+  events: configs/events.json
+video:
+  source: 0
+  width: 1280
+  height: 720
+  backend: avfoundation
+detector:
+  model: yolov8n.pt
+  imgsz: 640
+  conf: 0.15
+  iou: 0.5
+  classes:
+  - 0
+  pose:
+    enabled: true
+    model: yolov8n-pose.pt
+tracker:
+  iou_thresh: 0.4
+  max_age: 12
+  min_hits: 1
+rules:
+  debounce_frames: 0
+recorder:
+  seconds: 5
+  retain_days: 7
+visualizer:
+  hud: true
+  show_fps: true
+  debug_bottom_center: true
+  clicks:
+    debounce_ms: 150
+    min_px: 6
+    close_px: 12
+zones:
+  membership: bottom_center
+  overlap_min: 0.1

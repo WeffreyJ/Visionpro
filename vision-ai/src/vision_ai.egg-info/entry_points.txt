@@ -1,0 +1,3 @@
+[console_scripts]
+vision = vision.pipeline.main:app
+vision-api = vision.api.server:cli

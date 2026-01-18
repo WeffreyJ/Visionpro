@@ -1,0 +1,3 @@
+[
+  {"name":"any_person_in_A","if":{"zone":"ZoneA","cls":"person","count_gt":0},"then":["alert"]}
+]

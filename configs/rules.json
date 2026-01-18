@@ -1,0 +1,7 @@
+[
+  {
+    "name": "Person in ZoneA",
+    "if": { "zone": "ZoneA", "cls": "person", "count_gte": 1 },
+    "then": ["alert"]
+  }
+]
